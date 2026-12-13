@@ -29,40 +29,40 @@ class Developer {
 
 ---
 
-## `TECH STACK`
+<h2 align="center">TECH STACK</h2>
+<p align="center"><sub>~/skills · Tecnologías con las que trabajo y stack experimental</sub></p>
 
-`[ ~/skills ]`
-
-`// Tecnologías con las que trabajo.`
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="Javascript">
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
-  <img src="https://img.shields.io/badge/MOODLE-000000?style=for-the-badge&logo=moodle&logoColor=FFFFFF" alt="Moodle">
-  <img src="https://img.shields.io/badge/MYSQL-000000?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL">
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Github">
-  <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git">
-  <img src="https://img.shields.io/badge/PLESK-000000?style=for-the-badge&logo=plesk&logoColor=FFFFFF" alt="Plesk">
-  <img src="https://img.shields.io/badge/ALMALINUX-000000?style=for-the-badge&logo=almalinux&logoColor=FFFFFF" alt="Almalinux">
-</p>
-
-## `EXPERIMENTAL STACK`
-
-`[ ~/experimental ]`
-
-`// Tecnologías que estoy explorando.`
-
-<p align="left">
-  <img src="https://img.shields.io/badge/ORACLE_XE-0A0A0A?style=for-the-badge" alt="Oracle XE">
-  <img src="https://img.shields.io/badge/DOCKER-0A0A0A?style=for-the-badge&logo=docker&logoColor=CAD5E2" alt="Docker">
-  <img src="https://img.shields.io/badge/PYTHON-0A0A0A?style=for-the-badge&logo=python&logoColor=CAD5E2" alt="Python">
-  <img src="https://img.shields.io/badge/TAILWINDCSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=CAD5E2" alt="TailwindCSS">
-  <img src="https://img.shields.io/badge/LARAVEL-0A0A0A?style=for-the-badge&logo=laravel&logoColor=CAD5E2" alt="Laravel">
-  <img src="https://img.shields.io/badge/POSTGRESQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=CAD5E2" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/N8N-0A0A0A?style=for-the-badge&logo=n8n&logoColor=CAD5E2" alt="N8N">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><b>CORE STACK</b><br><sub>Tecnologías con las que trabajo</sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML">
+        <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS">
+        <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="Javascript">
+        <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
+        <img src="https://img.shields.io/badge/MOODLE-000000?style=for-the-badge&logo=moodle&logoColor=FFFFFF" alt="Moodle">
+        <img src="https://img.shields.io/badge/MYSQL-000000?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL">
+        <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Github">
+        <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git">
+        <img src="https://img.shields.io/badge/PLESK-000000?style=for-the-badge&logo=plesk&logoColor=FFFFFF" alt="Plesk">
+        <img src="https://img.shields.io/badge/ALMALINUX-000000?style=for-the-badge&logo=almalinux&logoColor=FFFFFF" alt="Almalinux">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>EXPERIMENTAL STACK</b><br><sub>Tecnologías que estoy explorando</sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/ORACLE_XE-0A0A0A?style=for-the-badge" alt="Oracle XE">
+        <img src="https://img.shields.io/badge/DOCKER-0A0A0A?style=for-the-badge&logo=docker&logoColor=CAD5E2" alt="Docker">
+        <img src="https://img.shields.io/badge/PYTHON-0A0A0A?style=for-the-badge&logo=python&logoColor=CAD5E2" alt="Python">
+        <img src="https://img.shields.io/badge/TAILWINDCSS-0A0A0A?style=for-the-badge&logo=tailwindcss&logoColor=CAD5E2" alt="TailwindCSS">
+        <img src="https://img.shields.io/badge/LARAVEL-0A0A0A?style=for-the-badge&logo=laravel&logoColor=CAD5E2" alt="Laravel">
+        <img src="https://img.shields.io/badge/POSTGRESQL-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=CAD5E2" alt="PostgreSQL">
+        <img src="https://img.shields.io/badge/N8N-0A0A0A?style=for-the-badge&logo=n8n&logoColor=CAD5E2" alt="N8N">
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
