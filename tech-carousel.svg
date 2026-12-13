@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Tech Stack Carousel - Luis Hernandez">
+  <defs>
+    <clipPath id="trackClip">
+      <rect x="1" y="1" width="838" height="188"/>
+    </clipPath>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a0a0a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a0a0a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .track-left {
+      animation: scrollLeft 28s linear infinite;
+    }
+    .track-right {
+      animation: scrollRight 24s linear infinite;
+    }
+    @keyframes scrollLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1069px); }
+    }
+    @keyframes scrollRight {
+      0% { transform: translateX(-841px); }
+      100% { transform: translateX(0px); }
+    }
+  </style>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="839" height="189" fill="#0a0a0a" stroke="#262626" stroke-width="1"/>
+
+  <!-- Row 1 header -->
+  <text x="20" y="25" fill="#90a1b9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">// CORE STACK</text>
+  <text x="820" y="25" text-anchor="end" fill="#45556c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1">[ 10 ]</text>
+
+  <!-- Row 2 header -->
+  <text x="20" y="113" fill="#62748e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">// EXPERIMENTAL STACK</text>
+  <text x="820" y="113" text-anchor="end" fill="#45556c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1">[ 07 ]</text>
+
+  <!-- Subtle divider between rows -->
+  <line x1="20" y1="92" x2="820" y2="92" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Animated tracks -->
+  <g clip-path="url(#trackClip)">
+    <g class="track-left">
+      <rect x="0" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="14" y="55" width="4" height="4" fill="#ffffff"/><text x="26" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">HTML</text>
+      <rect x="98" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="112" y="55" width="4" height="4" fill="#ffffff"/><text x="124" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">CSS</text>
+      <rect x="196" y="38" width="128" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="210" y="55" width="4" height="4" fill="#ffffff"/><text x="222" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">JAVASCRIPT</text>
+      <rect x="336" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="350" y="55" width="4" height="4" fill="#ffffff"/><text x="362" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PHP</text>
+      <rect x="434" y="38" width="93" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="448" y="55" width="4" height="4" fill="#ffffff"/><text x="460" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">MOODLE</text>
+      <rect x="539" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="553" y="55" width="4" height="4" fill="#ffffff"/><text x="565" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">MYSQL</text>
+      <rect x="637" y="38" width="93" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="651" y="55" width="4" height="4" fill="#ffffff"/><text x="663" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">GITHUB</text>
+      <rect x="742" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="756" y="55" width="4" height="4" fill="#ffffff"/><text x="768" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">GIT</text>
+      <rect x="840" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="854" y="55" width="4" height="4" fill="#ffffff"/><text x="866" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PLESK</text>
+      <rect x="938" y="38" width="119" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="952" y="55" width="4" height="4" fill="#ffffff"/><text x="964" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">ALMALINUX</text>
+      <rect x="1069" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1083" y="55" width="4" height="4" fill="#ffffff"/><text x="1095" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">HTML</text>
+      <rect x="1167" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1181" y="55" width="4" height="4" fill="#ffffff"/><text x="1193" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">CSS</text>
+      <rect x="1265" y="38" width="128" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1279" y="55" width="4" height="4" fill="#ffffff"/><text x="1291" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">JAVASCRIPT</text>
+      <rect x="1405" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1419" y="55" width="4" height="4" fill="#ffffff"/><text x="1431" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PHP</text>
+      <rect x="1503" y="38" width="93" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1517" y="55" width="4" height="4" fill="#ffffff"/><text x="1529" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">MOODLE</text>
+      <rect x="1608" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1622" y="55" width="4" height="4" fill="#ffffff"/><text x="1634" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">MYSQL</text>
+      <rect x="1706" y="38" width="93" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1720" y="55" width="4" height="4" fill="#ffffff"/><text x="1732" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">GITHUB</text>
+      <rect x="1811" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1825" y="55" width="4" height="4" fill="#ffffff"/><text x="1837" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">GIT</text>
+      <rect x="1909" y="38" width="86" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="1923" y="55" width="4" height="4" fill="#ffffff"/><text x="1935" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PLESK</text>
+      <rect x="2007" y="38" width="119" height="38" fill="#000000" stroke="#333333" stroke-width="1"/><rect x="2021" y="55" width="4" height="4" fill="#ffffff"/><text x="2033" y="62" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">ALMALINUX</text>
+    </g>
+    <g class="track-right">
+      <rect x="0" y="126" width="119" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="14" y="143" width="4" height="4" fill="#62748e"/><text x="26" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">ORACLE XE</text>
+      <rect x="131" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="145" y="143" width="4" height="4" fill="#62748e"/><text x="157" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">DOCKER</text>
+      <rect x="236" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="250" y="143" width="4" height="4" fill="#62748e"/><text x="262" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PYTHON</text>
+      <rect x="341" y="126" width="136" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="355" y="143" width="4" height="4" fill="#62748e"/><text x="367" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">TAILWINDCSS</text>
+      <rect x="489" y="126" width="102" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="503" y="143" width="4" height="4" fill="#62748e"/><text x="515" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">LARAVEL</text>
+      <rect x="603" y="126" width="128" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="617" y="143" width="4" height="4" fill="#62748e"/><text x="629" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">POSTGRESQL</text>
+      <rect x="743" y="126" width="86" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="757" y="143" width="4" height="4" fill="#62748e"/><text x="769" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">N8N</text>
+      <rect x="841" y="126" width="119" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="855" y="143" width="4" height="4" fill="#62748e"/><text x="867" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">ORACLE XE</text>
+      <rect x="972" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="986" y="143" width="4" height="4" fill="#62748e"/><text x="998" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">DOCKER</text>
+      <rect x="1077" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1091" y="143" width="4" height="4" fill="#62748e"/><text x="1103" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PYTHON</text>
+      <rect x="1182" y="126" width="136" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1196" y="143" width="4" height="4" fill="#62748e"/><text x="1208" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">TAILWINDCSS</text>
+      <rect x="1330" y="126" width="102" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1344" y="143" width="4" height="4" fill="#62748e"/><text x="1356" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">LARAVEL</text>
+      <rect x="1444" y="126" width="128" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1458" y="143" width="4" height="4" fill="#62748e"/><text x="1470" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">POSTGRESQL</text>
+      <rect x="1584" y="126" width="86" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1598" y="143" width="4" height="4" fill="#62748e"/><text x="1610" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">N8N</text>
+      <rect x="1682" y="126" width="119" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1696" y="143" width="4" height="4" fill="#62748e"/><text x="1708" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">ORACLE XE</text>
+      <rect x="1813" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1827" y="143" width="4" height="4" fill="#62748e"/><text x="1839" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">DOCKER</text>
+      <rect x="1918" y="126" width="93" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="1932" y="143" width="4" height="4" fill="#62748e"/><text x="1944" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">PYTHON</text>
+      <rect x="2023" y="126" width="136" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="2037" y="143" width="4" height="4" fill="#62748e"/><text x="2049" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">TAILWINDCSS</text>
+      <rect x="2171" y="126" width="102" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="2185" y="143" width="4" height="4" fill="#62748e"/><text x="2197" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">LARAVEL</text>
+      <rect x="2285" y="126" width="128" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="2299" y="143" width="4" height="4" fill="#62748e"/><text x="2311" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">POSTGRESQL</text>
+      <rect x="2425" y="126" width="86" height="38" fill="#050505" stroke="#262626" stroke-width="1"/><rect x="2439" y="143" width="4" height="4" fill="#62748e"/><text x="2451" y="150" fill="#cad5e2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.8">N8N</text>
+    </g>
+    <!-- Edge fade masks -->
+    <rect x="1" y="34" width="64" height="46" fill="url(#fadeLeft)"/>
+    <rect x="775" y="34" width="64" height="46" fill="url(#fadeRight)"/>
+    <rect x="1" y="122" width="64" height="46" fill="url(#fadeLeft)"/>
+    <rect x="775" y="122" width="64" height="46" fill="url(#fadeRight)"/>
+  </g>
+</svg>
