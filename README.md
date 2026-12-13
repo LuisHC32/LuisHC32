@@ -66,7 +66,3 @@ class Developer {
   <a href="https://github.com/LuisHC32">🐙 github.com/LuisHC32</a> ·
   <a href="https://www.linkedin.com/in/luis-hernandez-253997388/">💼 LinkedIn</a>
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=80&section=footer&text=%C2%A9%202026%20LUIS%20HERNANDEZ&fontSize=14&fontColor=62748E" alt="© Luis Hernandez" width="100%">
-</p>
