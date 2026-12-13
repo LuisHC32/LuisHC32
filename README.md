@@ -12,18 +12,19 @@
   <a href="https://www.linkedin.com/in/luis-hernandez-253997388/"><img src="https://img.shields.io/badge/LINKEDIN-LUIS_HERNANDEZ-0A0A0A?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-```text
-┌─ Developer.ts ──────────────────────────────────┐
-│ class Developer {                               │
-│     name = 'Luis Hernandez';                    │
-│     country = 'Chile';                          │
-│                                                 │
-│     deploy() {                                  │
-│         // Ready for production                 │
-│         return true;                            │
-│     }                                           │
-│ }                                               │
-└─────────────────────────────────────────────────┘
+```ts
+// Developer.ts
+class Developer {
+  readonly name = 'Luis Hernandez';
+  readonly role = 'Desarrollador Web Full Stack';
+  readonly country = 'Chile';
+  readonly site = 'https://novatechnology.site';
+
+  deploy(): boolean {
+    // Ready for production
+    return true;
+  }
+}
 ```
 
 ---
