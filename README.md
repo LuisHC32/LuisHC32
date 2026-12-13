@@ -49,8 +49,8 @@ class Developer {
 | [Servidor de Minecraft con Docker](https://github.com/LuisHC32/ServerMinecraftWithDocker) | Entorno contenerizado para la implementación de servidores de Minecraft mediante Docker. | Docker | Completado |
 | LMS, plataforma para escuelas de conductores | Plataforma de aprendizaje a medida para escuelas de conductores profesionales. Gestiona cursos, contenidos, evaluaciones, exámenes prácticos, contratos y el control de horas de conexión de cada alumno. | Laravel, PHP, MySQL | Completado |
 | StockPOS | Sistema de control de inventarios para la gestión centralizada de productos y stock. | PHP, JS, HTML, CSS, MySQL | En progreso |
-| Plugin Tiempo de Sesión | Plugin para Moodle que controla y limita el tiempo de sesión de los usuarios, con reportes por curso y alumno. | PHP, JS, XML | En progreso |
-| Plugin de firmado de servicios | Plugin para Moodle que permite a los usuarios firmar digitalmente servicios y documentos. | PHP, JS, XML | En progreso |
+| Plugin Tiempo de Sesión | Plugin para Moodle que controla y limita el tiempo de sesión de los usuarios, con reportes por curso y alumno. | PHP, JS, XML, Moodle | En progreso |
+| Plugin de firmado de servicios | Plugin para Moodle que permite a los usuarios firmar digitalmente servicios y documentos. | PHP, JS, XML, Moodle  | En progreso |
 | [omp-openrouter](https://github.com/LuisHC32/omp-openrouter) | Extensión para Oh My Pi que agrega el comando `/openrouter` para cambiar el modelo activo y fijar el proveedor que lo sirve. | TypeScript | Público |
 | [omp-discord](https://github.com/LuisHC32/omp-discord) | Extensión de Discord Rich Presence para Oh My Pi. | TypeScript | Público |
 
