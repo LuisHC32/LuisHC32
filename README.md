@@ -59,26 +59,25 @@ class Developer {
 </p>
 
 ---
+<h2 align="center">PROYECTOS DESARROLLADOS</h2>
+<p align="center"><sub>~/projects · Proyectos construidos con stack tecnológico moderno</sub></p>
 
-<h2 align="center">ACTIVIDAD EN GITHUB</h2>
-<p align="center"><sub>~/github</sub></p>
+| Proyecto | Descripción | Stack | Estado |
+|---|---|---|---|
+| [LaravelOneCommand](https://github.com/LuisHC32/LaravelOneCommand) | Despliega un entorno Laravel completo con un solo comando: Docker levanta PHP, MySQL y Nginx y deja tu proyecto listo automáticamente. | Docker, Shell | Completado |
+| [Bot de música de Discord](https://github.com/LuisHC32/discord) | Bot de Discord para reproducir música desde YouTube. | Docker, Python | Completado |
+| [Sudoku](https://novatechnology.site/#projects) | Aplicación personal de Sudoku, similar a las tradicionales, pero completamente libre de publicidad. | React Native, Expo, TypeScript, React, NativeWind, AsyncStorage | Completado |
+| [Servidor de Minecraft con Docker](https://github.com/LuisHC32/ServerMinecraftWithDocker) | Entorno contenerizado para la implementación de servidores de Minecraft mediante Docker. | Docker | Completado |
+| LMS, plataforma para escuelas de conductores | Plataforma de aprendizaje a medida para escuelas de conductores profesionales. Gestiona cursos, contenidos, evaluaciones, exámenes prácticos, contratos y el control de horas de conexión de cada alumno. | Laravel, PHP, MySQL | Completado |
+| StockPOS | Sistema de control de inventarios para la gestión centralizada de productos y stock. | PHP, JS, HTML, CSS, MySQL | En progreso |
+| Plugin Tiempo de Sesión | Plugin para Moodle que controla y limita el tiempo de sesión de los usuarios, con reportes por curso y alumno. | PHP, JS, XML | En progreso |
+| Plugin de firmado de servicios | Plugin para Moodle que permite a los usuarios firmar digitalmente servicios y documentos. | PHP, JS, XML | En progreso |
+| [omp-openrouter](https://github.com/LuisHC32/omp-openrouter) | Extensión para Oh My Pi que agrega el comando `/openrouter` para cambiar el modelo activo y fijar el proveedor que lo sirve. | TypeScript | Público |
+| [omp-discord](https://github.com/LuisHC32/omp-discord) | Extensión de Discord Rich Presence para Oh My Pi. | TypeScript | Público |
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=LuisHC32&show_icons=true&locale=es&bg_color=0A0A0A&title_color=FFFFFF&icon_color=FFFFFF&text_color=E2E8F0&border_color=333333&border_radius=0" alt="Estadísticas de GitHub de Luis Hernandez" height="170">
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisHC32&layout=compact&locale=es&bg_color=0A0A0A&title_color=FFFFFF&text_color=90A1B9&border_color=333333&border_radius=0" alt="Lenguajes más usados" height="170">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com/?user=LuisHC32&background=0A0A0A&border=333333&stroke=333333&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=FFFFFF&sideLabels=90A1B9&dates=62748E&border_radius=0" alt="Racha de contribuciones de Luis Hernandez" height="170">
-    </td>
-  </tr>
-</table>
-
+<p align="center">
+  <a href="https://novatechnology.site/#projects"><img src="https://img.shields.io/badge/VER_TODOS_LOS_PROYECTOS-NOVATECHNOLOGY.SITE-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=FFFFFF&color=FFFFFF" alt="Ver todos los proyectos"></a>
+</p>
 ---
 
 <h2 align="center">CONTACTO</h2>
