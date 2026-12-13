@@ -60,7 +60,6 @@ class Developer {
 
 ---
 <h2 align="center">ACTIVIDAD EN GITHUB</h2>
-<p align="center"><sub>~/github</sub></p>
 <table align="center">
   <tr>
     <td align="center">
