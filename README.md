@@ -60,8 +60,6 @@ class Developer {
 
 
 <h2 align="center">CONTACTO</h2>
-<p align="center"><sub>Estado: Disponible para trabajos freelance</sub></p>
-
 <p align="center">
   <a href="mailto:luis.hc32@mail.grokbot.com"><img src="https://img.shields.io/badge/EMAIL-LUIS.HC32%40MAIL.GROKBOT.COM-0A0A0A?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email"></a>
   <a href="https://novatechnology.site/#contact">🌐 novatechnology.site</a> ·
