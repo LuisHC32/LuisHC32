@@ -1,114 +1,120 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:374151&height=140&section=header&text=Luis%20Hernandez&fontSize=42&fontColor=ffffff&desc=Desarrollador%20Web%20Full%20Stack%20%C2%B7%20Chile&descSize=18" alt="Luis Hernandez, Desarrollador Web Full Stack, Chile" width="100%">
-</p>
-
-<h2 align="center">Sistemas web escalables y listos para producción</h2>
-
-<p align="center">
-  Desarrollo aplicaciones web, plataformas LMS, plugins para Moodle y herramientas que automatizan despliegues y flujos de trabajo.<br>
-  Todo mi trabajo está reunido en <a href="https://novatechnology.site"><b>novatechnology.site</b></a>.
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:1a0b3d,100:00f0ff&height=200&section=header&text=LUIS%20HERNANDEZ&fontSize=52&fontColor=00f0ff&desc=FULL%20STACK%20%2F%2F%20SISTEMAS%20WEB%20%2F%2F%20INFRAESTRUCTURA&descSize=18&descAlignY=72&animation=twinkling&fontAlignY=42" alt="Luis Hernandez, Full Stack" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://novatechnology.site"><img src="https://img.shields.io/badge/Ver%20portafolio-novatechnology.site-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portafolio"></a>
-  <a href="https://www.linkedin.com/in/luis-hernandez-253997388/"><img src="https://img.shields.io/badge/Contactar%20por-LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=720&lines=Desarrollador+Web+Full+Stack;Sistemas+web+escalables+y+listos+para+producci%C3%B3n;Infraestructura+con+Docker%2C+Plesk+y+AlmaLinux;Automatizaci%C3%B3n+y+extensiones+para+Oh+My+Pi;Chile" alt="Desarrollador Web Full Stack, sistemas web escalables, infraestructura y automatización, Chile">
+</p>
+
+<p align="center">
+  <a href="https://novatechnology.site"><img src="https://img.shields.io/badge/PORTFOLIO-NOVATECHNOLOGY.SITE-0d0221?style=for-the-badge&logo=googlechrome&logoColor=00f0ff" alt="Portafolio"></a>
+  <a href="https://github.com/LuisHC32"><img src="https://img.shields.io/badge/GITHUB-LUISHC32-0d0221?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/luis-hernandez-253997388/"><img src="https://img.shields.io/badge/LINKEDIN-LUIS%20HERNANDEZ-0d0221?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 ---
 
-## Qué puedo construir
+## `> SYSTEM SPECS // STACK`
 
-- **Plataformas de aprendizaje (LMS):** cursos, contenidos, evaluaciones y seguimiento de alumnos.
-- **Plugins para Moodle:** control de tiempo de sesión y firma digital de servicios y documentos.
-- **Sistemas de gestión:** control de inventarios y stock centralizado.
-- **Automatización e infraestructura:** entornos con Docker que se levantan con un solo comando, y extensiones para herramientas de desarrollo.
-
----
-
-## Proyectos destacados
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,ts,python,mysql,postgres,docker,git&theme=dark&perline=6" alt="Stack de Luis Hernandez">
+</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/LuisHC32/LaravelOneCommand">
-        <img src="https://novatechnology.site/uploads/projects/dteDEqqm92vGlgG2PGvLvKutfUn4DRKfMwXEv2zK.png" alt="LaravelOneCommand" width="100%">
-      </a>
-      <h3>LaravelOneCommand</h3>
-      <p align="left">Despliega un entorno Laravel completo con un solo comando: Docker levanta PHP, MySQL y Nginx y deja el proyecto listo automáticamente.</p>
-      <p align="left"><sub>Docker · Shell</sub></p>
-      <a href="https://github.com/LuisHC32/LaravelOneCommand">Ver código →</a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/LuisHC32/discord">
-        <img src="https://novatechnology.site/uploads/projects/rrfhGyexWB1solbF8ZeQ7hz3F4eBVbLyAbOijInw.png" alt="Bot de música de Discord" width="100%">
-      </a>
-      <h3>Bot de música de Discord</h3>
-      <p align="left">Bot de Discord para reproducir música desde YouTube, con cola de reproducción y comandos para pausar, saltar y limpiar la lista.</p>
-      <p align="left"><sub>Python · Docker</sub></p>
-      <a href="https://github.com/LuisHC32/discord">Ver código →</a>
+    <td valign="top"><b><code>[ WEB ]</code></b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-0d0221?style=flat-square&logo=html5&logoColor=00f0ff" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS3-0d0221?style=flat-square&logo=css&logoColor=00f0ff" alt="CSS3">
+      <img src="https://img.shields.io/badge/JAVASCRIPT-0d0221?style=flat-square&logo=javascript&logoColor=00f0ff" alt="JavaScript">
+      <img src="https://img.shields.io/badge/TYPESCRIPT-0d0221?style=flat-square&logo=typescript&logoColor=00f0ff" alt="TypeScript">
+      <img src="https://img.shields.io/badge/PHP-0d0221?style=flat-square&logo=php&logoColor=00f0ff" alt="PHP">
+      <img src="https://img.shields.io/badge/LARAVEL-0d0221?style=flat-square&logo=laravel&logoColor=00f0ff" alt="Laravel">
+      <img src="https://img.shields.io/badge/TAILWINDCSS-0d0221?style=flat-square&logo=tailwindcss&logoColor=00f0ff" alt="TailwindCSS">
+      <img src="https://img.shields.io/badge/MOODLE-0d0221?style=flat-square&logo=moodle&logoColor=00f0ff" alt="Moodle">
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://novatechnology.site/#projects">
-        <img src="https://novatechnology.site/uploads/projects/xCl7f5gGq2VXAxFF0lfFNxhB0P3jUzVRsXiUa41s.jpg" alt="Sudoku" width="100%">
-      </a>
-      <h3>Sudoku</h3>
-      <p align="left">Aplicación personal de Sudoku, similar a las tradicionales, pero completamente libre de publicidad.</p>
-      <p align="left"><sub>React Native · Expo · TypeScript · NativeWind · AsyncStorage</sub></p>
-      <a href="https://novatechnology.site/#projects">Ver en el portafolio →</a>
+    <td valign="top"><b><code>[ DATA ]</code></b></td>
+    <td>
+      <img src="https://img.shields.io/badge/MYSQL-1a0b3d?style=flat-square&logo=mysql&logoColor=b794ff" alt="MySQL">
+      <img src="https://img.shields.io/badge/POSTGRESQL-1a0b3d?style=flat-square&logo=postgresql&logoColor=b794ff" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/ORACLE%20XE-1a0b3d?style=flat-square" alt="Oracle XE">
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/LuisHC32/ServerMinecraftWithDocker">
-        <img src="https://novatechnology.site/uploads/projects/EJZmTxLPmmIaUTBq7yXaHWGoJGGUY6bKUrBuJqiu.png" alt="Servidor de Minecraft con Docker" width="100%">
-      </a>
-      <h3>Servidor de Minecraft con Docker</h3>
-      <p align="left">Entorno contenerizado para implementar servidores de Minecraft con Docker, con mundo persistente y soporte para mods.</p>
-      <p align="left"><sub>Docker Compose</sub></p>
-      <a href="https://github.com/LuisHC32/ServerMinecraftWithDocker">Ver código →</a>
+  </tr>
+  <tr>
+    <td valign="top"><b><code>[ INFRA ]</code></b></td>
+    <td>
+      <img src="https://img.shields.io/badge/DOCKER-0d0221?style=flat-square&logo=docker&logoColor=00f0ff" alt="Docker">
+      <img src="https://img.shields.io/badge/ALMALINUX-0d0221?style=flat-square&logo=almalinux&logoColor=00f0ff" alt="AlmaLinux">
+      <img src="https://img.shields.io/badge/PLESK-0d0221?style=flat-square&logo=plesk&logoColor=00f0ff" alt="Plesk">
+      <img src="https://img.shields.io/badge/N8N-0d0221?style=flat-square&logo=n8n&logoColor=00f0ff" alt="n8n">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b><code>[ TOOLS ]</code></b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GIT-1a0b3d?style=flat-square&logo=git&logoColor=b794ff" alt="Git">
+      <img src="https://img.shields.io/badge/GITHUB-1a0b3d?style=flat-square&logo=github&logoColor=b794ff" alt="GitHub">
+      <img src="https://img.shields.io/badge/PYTHON-1a0b3d?style=flat-square&logo=python&logoColor=b794ff" alt="Python">
+      <img src="https://img.shields.io/badge/REACT%20NATIVE-1a0b3d?style=flat-square&logo=react&logoColor=b794ff" alt="React Native">
+      <img src="https://img.shields.io/badge/EXPO-1a0b3d?style=flat-square&logo=expo&logoColor=b794ff" alt="Expo">
     </td>
   </tr>
 </table>
 
-<!-- Opcional: cambia cualquiera de las 4 tarjetas por otro proyecto del portafolio. Otras opciones públicas en novatechnology.site:
-     - LMS, plataforma para escuelas de conductores (Laravel, PHP, MySQL): cursos, contenidos, evaluaciones, exámenes prácticos, contratos y control de horas de conexión.
-     - StockPOS: sistema de control de inventarios (PHP, JS, MySQL).
-     - Plugin Tiempo de Sesión para Moodle y Plugin de firmado de servicios para Moodle.
-     - omp-openrouter y omp-discord: extensiones para Oh My Pi.
--->
+---
 
-### Más proyectos
+## `> TELEMETRY // GITHUB`
 
-| Proyecto | Qué resuelve | Stack |
-|---|---|---|
-| LMS para escuelas de conductores | Gestiona cursos, contenidos, evaluaciones, exámenes prácticos, contratos y el control de horas de conexión de cada alumno. | Laravel, PHP, MySQL |
-| StockPOS | Control de inventarios para la gestión centralizada de productos y stock. | PHP, JS, HTML, CSS, MySQL |
-| Plugin Tiempo de Sesión (Moodle) | Controla y limita el tiempo de sesión de los usuarios, con reportes por curso y alumno. | PHP, JS, XML |
-| Plugin de firmado de servicios (Moodle) | Permite a los usuarios firmar digitalmente servicios y documentos. | PHP, JS, XML |
-| [omp-openrouter](https://github.com/LuisHC32/omp-openrouter) | Elige con un comando el modelo de OpenRouter y el proveedor exacto que lo sirve dentro de Oh My Pi. | TypeScript |
-| [omp-discord](https://github.com/LuisHC32/omp-discord) | Muestra en Discord qué estás haciendo en Oh My Pi, con modos de privacidad. | TypeScript |
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=LuisHC32&show_icons=true&hide_border=true&theme=tokyonight&locale=es&bg_color=00000000" alt="Estadísticas de GitHub de Luis Hernandez" height="170">
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisHC32&layout=compact&hide_border=true&theme=tokyonight&locale=es&bg_color=00000000" alt="Lenguajes más usados" height="170">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com/?user=LuisHC32&hide_border=true&theme=tokyonight&background=00000000" alt="Racha de contribuciones de Luis Hernandez" height="170">
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Stack principal
+## `> REPOSITORIES // PUBLIC`
+
+| # | Repositorio | Descripción | Stack |
+|:--:|---|---|---|
+| 01 | [`omp-openrouter`](https://github.com/LuisHC32/omp-openrouter) | Extensión para Oh My Pi (`omp`) que agrega `/openrouter`: cambia el modelo activo y fija el proveedor de OpenRouter que lo sirve. | TypeScript · Bun |
+| 02 | [`omp-discord`](https://github.com/LuisHC32/omp-discord) | Extensión de Discord Rich Presence para Oh My Pi: modelo, proyecto y actividad de la sesión, con modos de privacidad. | TypeScript |
+| 03 | [`EVU3_HERNANDEZ_LUIS`](https://github.com/LuisHC32/EVU3_HERNANDEZ_LUIS) | App móvil de tareas con cuentas de usuario, sincronización automática, fecha límite con feriados de Chile y recuperación de contraseña. | React Native · Expo · TypeScript |
+| 04 | [`discord`](https://github.com/LuisHC32/discord) | Bot de Discord para reproducir música desde YouTube, con cola de reproducción. | Python · discord.py · Docker |
+| 05 | [`LaravelOneCommand`](https://github.com/LuisHC32/LaravelOneCommand) | Autoinstalador que levanta un entorno Laravel con PHP, MySQL y Nginx en Docker con un solo comando. | Shell · Docker |
+| 06 | [`ServerMinecraftWithDocker`](https://github.com/LuisHC32/ServerMinecraftWithDocker) | Entorno con Docker Compose para montar un servidor de Minecraft. | Docker Compose |
+
+```text
+┌─ luis@novatechnology ─────────────────────────────┐
+│ rol        : Desarrollador Web Full Stack         │
+│ ubicación  : Chile                                │
+│ portafolio : https://novatechnology.site          │
+│ linkedin   : linkedin.com/in/luis-hernandez-...   │
+│ github     : github.com/LuisHC32                  │
+│ estado     : [ ONLINE ]                           │
+└───────────────────────────────────────────────────┘
+```
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,mysql,postgres,docker,python,ts,git&perline=6" alt="Stack principal">
+  <a href="https://novatechnology.site">🌐 novatechnology.site</a> ·
+  <a href="https://www.linkedin.com/in/luis-hernandez-253997388/">💼 LinkedIn</a> ·
+  <a href="https://github.com/LuisHC32">🐙 GitHub</a>
 </p>
 
----
-
-## Hablemos
+<!-- Opcional: correo público de contacto, si quieres mostrarlo. -->
 
 <p align="center">
-  ¿Tienes un proyecto web, un LMS o una automatización en mente?<br>
-  Revisa mi portafolio o escríbeme por LinkedIn.
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:1a0b3d,100:0d0221&height=110&section=footer" alt="" width="100%">
 </p>
-
-<p align="center">
-  🌐 <a href="https://novatechnology.site">novatechnology.site</a> ·
-  💼 <a href="https://www.linkedin.com/in/luis-hernandez-253997388/">LinkedIn</a> ·
-  🐙 <a href="https://github.com/LuisHC32">GitHub</a>
-</p>
-
-<!-- Opcional: agrega aquí tu correo de contacto público si quieres mostrarlo. El portafolio tiene un formulario de contacto. -->
