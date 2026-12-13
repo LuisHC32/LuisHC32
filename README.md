@@ -58,6 +58,24 @@ class Developer {
   <a href="https://novatechnology.site/#projects"><img src="https://img.shields.io/badge/VER_TODOS_LOS_PROYECTOS-NOVATECHNOLOGY.SITE-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Ver todos los proyectos"></a>
 </p>
 
+---
+<h2 align="center">ACTIVIDAD EN GITHUB</h2>
+<p align="center"><sub>~/github</sub></p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=LuisHC32&show_icons=true&locale=es&bg_color=0A0A0A&title_color=FFFFFF&icon_color=FFFFFF&text_color=E2E8F0&border_color=333333&border_radius=0" alt="Estadísticas de GitHub de Luis Hernandez" height="170">
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisHC32&layout=compact&locale=es&bg_color=0A0A0A&title_color=FFFFFF&text_color=90A1B9&border_color=333333&border_radius=0" alt="Lenguajes más usados" height="170">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com/?user=LuisHC32&background=0A0A0A&border=333333&stroke=333333&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=FFFFFF&sideLabels=90A1B9&dates=62748E&border_radius=0" alt="Racha de contribuciones de Luis Hernandez" height="170">
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">CONTACTO</h2>
 <p align="center">
