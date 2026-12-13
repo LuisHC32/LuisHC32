@@ -41,50 +41,18 @@ class Developer {
 <h2 align="center">PROYECTOS DESARROLLADOS</h2>
 <p align="center"><sub>Proyectos construidos</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LuisHC32/LaravelOneCommand"><img src="https://novatechnology.site/uploads/projects/dteDEqqm92vGlgG2PGvLvKutfUn4DRKfMwXEv2zK.png" alt="LaravelOneCommand" width="100%"></a>
-      <p><sub><code>PORTAFOLIO  //  2026</code> · <code>COMPLETADO</code></sub></p>
-      <h3><a href="https://github.com/LuisHC32/LaravelOneCommand">LaravelOneCommand</a></h3>
-      <p><sub>Despliega un entorno Laravel completo con un solo comando: Docker levanta PHP, MySQL y Nginx y deja tu proyecto listo automáticamente.</sub></p>
-      <p><sub><code>DOCKER</code> <code>SHELL</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LuisHC32/discord"><img src="https://novatechnology.site/uploads/projects/rrfhGyexWB1solbF8ZeQ7hz3F4eBVbLyAbOijInw.png" alt="Bot de música de Discord" width="100%"></a>
-      <p><sub><code>PORTAFOLIO  //  2026</code> · <code>COMPLETADO</code></sub></p>
-      <h3><a href="https://github.com/LuisHC32/discord">Bot de música de Discord</a></h3>
-      <p><sub>Bot de Discord para reproducir música desde YouTube.</sub></p>
-      <p><sub><code>DOCKER</code> <code>PYTHON</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://novatechnology.site/#projects"><img src="https://novatechnology.site/uploads/projects/xCl7f5gGq2VXAxFF0lfFNxhB0P3jUzVRsXiUa41s.jpg" alt="Sudoku" width="100%"></a>
-      <p><sub><code>PORTAFOLIO  //  2026</code> · <code>COMPLETADO</code></sub></p>
-      <h3><a href="https://novatechnology.site/#projects">Sudoku</a></h3>
-      <p><sub>Aplicación personal de Sudoku, similar a las tradicionales, pero completamente libre de publicidad.</sub></p>
-      <p><sub><code>REACT NATIVE</code> <code>EXPO</code> <code>TYPESCRIPT</code> <code>REACT</code> <code>TAILWINDCSS / NATIVEWIND</code> <code>ASYNCSTORAGE</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LuisHC32/ServerMinecraftWithDocker"><img src="https://novatechnology.site/uploads/projects/EJZmTxLPmmIaUTBq7yXaHWGoJGGUY6bKUrBuJqiu.png" alt="Servidor de Minecraft con Docker" width="100%"></a>
-      <p><sub><code>PORTAFOLIO  //  2026</code> · <code>COMPLETADO</code></sub></p>
-      <h3><a href="https://github.com/LuisHC32/ServerMinecraftWithDocker">Servidor de Minecraft con Docker</a></h3>
-      <p><sub>Entorno contenerizado para la implementación de servidores de Minecraft mediante Docker.</sub></p>
-      <p><sub><code>DOCKER</code></sub></p>
-    </td>
-  </tr>
-</table>
-
 | Proyecto | Categoría | Descripción | Stack | Estado |
 |---|---|---|---|---|
+| [LaravelOneCommand](https://github.com/LuisHC32/LaravelOneCommand) | `Portafolio` · 2026 | Despliega un entorno Laravel completo con un solo comando: Docker levanta PHP, MySQL y Nginx y deja tu proyecto listo automáticamente. | Docker, Shell | Completado |
+| [Bot de música de Discord](https://github.com/LuisHC32/discord) | `Portafolio` · 2026 | Bot de Discord para reproducir música desde YouTube. | Docker, Python | Completado |
+| [Sudoku](https://novatechnology.site/#projects) | `Portafolio` · 2026 | Aplicación personal de Sudoku, similar a las tradicionales, pero completamente libre de publicidad. | React Native, Expo, TypeScript, React, NativeWind, AsyncStorage | Completado |
+| [Servidor de Minecraft con Docker](https://github.com/LuisHC32/ServerMinecraftWithDocker) | `Portafolio` · 2026 | Entorno contenerizado para la implementación de servidores de Minecraft mediante Docker. | Docker | Completado |
 | LMS, plataforma para escuelas de conductores | `LMS` · 2026 | Plataforma de aprendizaje a medida para escuelas de conductores profesionales. Gestiona cursos, contenidos, evaluaciones, exámenes prácticos, contratos y el control de horas de conexión de cada alumno. | Laravel, PHP, MySQL | Completado |
-| StockPOS | `Sistema de gestión de inventarios` · 2025 | Sistema de control de inventarios para la gestión centralizada de productos y stock. | PHP, JS, HTML, CSS, MYSQL | En progreso |
+| StockPOS | `Inventarios` · 2025 | Sistema de control de inventarios para la gestión centralizada de productos y stock. | PHP, JS, HTML, CSS, MySQL | En progreso |
 | Plugin Tiempo de Sesión | `Moodle` · 2025 | Plugin para Moodle que controla y limita el tiempo de sesión de los usuarios, con reportes por curso y alumno. | PHP, JS, XML | En progreso |
 | Plugin de firmado de servicios | `Moodle` · 2025 | Plugin para Moodle que permite a los usuarios firmar digitalmente servicios y documentos. | PHP, JS, XML | En progreso |
 | [omp-openrouter](https://github.com/LuisHC32/omp-openrouter) | `GitHub` | Extensión para Oh My Pi que agrega el comando `/openrouter` para cambiar el modelo activo y fijar el proveedor que lo sirve. | TypeScript | Público |
 | [omp-discord](https://github.com/LuisHC32/omp-discord) | `GitHub` | Extensión de Discord Rich Presence para Oh My Pi. | TypeScript | Público |
-| [EVU3_HERNANDEZ_LUIS](https://github.com/LuisHC32/EVU3_HERNANDEZ_LUIS) | `GitHub` | App móvil de tareas con cuentas de usuario, sincronización automática y feriados de Chile. | React Native, Expo, TypeScript | Público |
 
 <p align="center">
   <a href="https://novatechnology.site/#projects"><img src="https://img.shields.io/badge/VER_TODOS_LOS_PROYECTOS-NOVATECHNOLOGY.SITE-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=FFFFFF&color=FFFFFF" alt="Ver todos los proyectos"></a>
