@@ -39,7 +39,6 @@ class Developer {
 ---
 
 <h2 align="center">PROYECTOS DESARROLLADOS</h2>
-<p align="center"><sub>Proyectos construidos</sub></p>
 
 | Proyecto | Descripción | Stack | Estado |
 |---|---|---|---|
@@ -55,9 +54,9 @@ class Developer {
 | [omp-discord](https://github.com/LuisHC32/omp-discord) | Extensión de Discord Rich Presence para Oh My Pi. | TypeScript | Público |
 
 <p align="center">
-  <a href="https://novatechnology.site/#projects"><img src="https://img.shields.io/badge/VER_TODOS_LOS_PROYECTOS-NOVATECHNOLOGY.SITE-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=FFFFFF&color=FFFFFF" alt="Ver todos los proyectos"></a>
+  <a href="https://novatechnology.site/#projects"><img src="https://img.shields.io/badge/VER_TODOS_LOS_PROYECTOS-NOVATECHNOLOGY.SITE-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Ver todos los proyectos"></a>
 </p>
----
+
 
 <h2 align="center">CONTACTO</h2>
 <p align="center"><sub>Estado: Disponible para trabajos freelance</sub></p>
