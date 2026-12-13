@@ -30,7 +30,7 @@ class Developer {
 ---
 
 <h2 align="center">TECH STACK</h2>
-<p align="center"><sub>~/skills · Tecnologías con las que trabajo y stack experimental</sub></p>
+<p align="center"><sub>Tecnologías con las que trabajo y stack experimental</sub></p>
 
 <p align="center">
   <img src="./tech-carousel.svg" alt="Tech Stack" width="100%">
@@ -39,7 +39,7 @@ class Developer {
 ---
 
 <h2 align="center">PROYECTOS DESARROLLADOS</h2>
-<p align="center"><sub>~/projects · Proyectos construidos con stack tecnológico moderno</sub></p>
+<p align="center"><sub>Proyectos construidos</sub></p>
 
 <table>
   <tr>
