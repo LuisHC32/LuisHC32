@@ -10,6 +10,7 @@
   <a href="https://novatechnology.site"><img src="https://img.shields.io/badge/VER_PROYECTOS-NOVATECHNOLOGY.SITE-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Ver proyectos en novatechnology.site"></a>
   <a href="https://github.com/LuisHC32"><img src="https://img.shields.io/badge/GITHUB-LUISHC32-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/luis-hernandez-253997388/"><img src="https://img.shields.io/badge/LINKEDIN-LUIS_HERNANDEZ-0A0A0A?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:luis.hc32@mail.grokbot.com"><img src="https://img.shields.io/badge/EMAIL-LUIS.HC32%40MAIL.GROKBOT.COM-0A0A0A?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email"></a>
 </p>
 
 ```ts
