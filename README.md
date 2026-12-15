@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=90A1B9&center=true&vCenter=true&width=760&lines=%3E+Creado+por%3A+Luis+Hernandez;%3E+Rol%3A+Desarrollador+Web+Full+Stack;%3E+Misi%C3%B3n%3A+Ingenier%C3%ADa+de+sistemas+web+escalables+y+listos+para+producci%C3%B3n.;%5B+SISTEMA+ACTIVO+%5D" alt="Creado por Luis Hernandez, rol Desarrollador Web Full Stack, misión ingeniería de sistemas web escalables y listos para producción, Sistema Activo">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=90A1B9&center=true&vCenter=true&width=760&lines=%3E+Creado+por%3A+Luis+Hernandez;%3E+Desarrollador+Web+Full+Stack;%5B+SISTEMA+ACTIVO+%5D" alt="Creado por Luis Hernandez, Desarrollador Web Full Stack, Sistema Activo">
 </p>
 
 <p align="center">
